@@ -1,0 +1,5 @@
+test +1234 #1234 void int uint ; () (  ) -1234567
+
+void main(void) {
+     int test = #1234;
+}
